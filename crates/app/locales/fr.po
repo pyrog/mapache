@@ -276,7 +276,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "A proposal still being written"
-msgstr ""
+msgstr "Une proposition encore en cours de rédaction"
 
 #: crates/mod-transit/src/tools.rs
 msgid "A public transport route (PTv2) to trace stop by stop on the map"
@@ -449,7 +449,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Accepted by a vote on its proposal"
-msgstr ""
+msgstr "Accepté par un vote sur sa proposition"
 
 #: crates/mod-lanes/src/tools.rs
 msgid "Access goes on lanes forward or backward"
@@ -848,7 +848,7 @@ msgstr ""
 
 #: crates/app/src/scripts_ui.rs crates/app/src/wiki_ui.rs
 msgid "All"
-msgstr ""
+msgstr "Tout"
 
 #: crates/app/src/replace_ui.rs
 msgid "All at once, so one undo takes it back"
@@ -1188,7 +1188,7 @@ msgstr "Interroger l'instance Overpass suivante (Paramètres → Services défin
 
 #: crates/app/src/wiki_ui.rs
 msgid "Asking the OSM wiki…"
-msgstr ""
+msgstr "Interrogation du wiki OSM…"
 
 #: crates/app/src/loader.rs
 msgid "Asking the server"
@@ -1314,7 +1314,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Back to {tag}"
-msgstr ""
+msgstr "Retour à {tag}"
 
 #: crates/app/src/profile_ui.rs crates/app/src/settings_ui.rs
 msgid "Back to {v} m"
@@ -1965,7 +1965,7 @@ msgstr "Cliquez pour accéder au suivant, dans la liste et sur la carte"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Click to read why on the wiki"
-msgstr ""
+msgstr "Cliquez pour lire pourquoi sur le wiki"
 
 #: crates/app/src/shapes_ui.rs
 msgid "Click two points on the photo a known distance apart, then say that distance"
@@ -4378,7 +4378,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Implies:"
-msgstr ""
+msgstr "Implique :"
 
 #: crates/app/src/settings_ui.rs
 msgid "In drawing, building mode, a new note, an area to download and the modules' tools on the map (cutting a building, moving a sidewalk…), a blue tag at the top of the map says what each click does and how to leave."
@@ -4698,15 +4698,15 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Its proposal is being voted on"
-msgstr ""
+msgstr "Sa proposition est en cours de vote"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Its proposal was given up"
-msgstr ""
+msgstr "Sa proposition a été abandonnée"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Its proposal was voted down"
-msgstr ""
+msgstr "Sa proposition a été rejetée par vote"
 
 #: crates/tools/src/relations.rs
 msgid "Its roles already fit; select ways to add to it"
@@ -4854,7 +4854,7 @@ msgstr "Motifs de clés"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Key {key}"
-msgstr ""
+msgstr "Clé {key}"
 
 #: crates/app/src/settings_ui.rs
 msgid "Keyboard and mouse"
@@ -5498,19 +5498,19 @@ msgstr "mai"
 
 #: crates/app/src/wiki_ui.rs
 msgid "May be used on areas"
-msgstr ""
+msgstr "Peut être utilisé sur les surfaces"
 
 #: crates/app/src/wiki_ui.rs
 msgid "May be used on nodes"
-msgstr ""
+msgstr "Peut être utilisé sur les nœuds"
 
 #: crates/app/src/wiki_ui.rs
 msgid "May be used on relations"
-msgstr ""
+msgstr "Peut être utilisé sur les relations"
 
 #: crates/app/src/wiki_ui.rs
 msgid "May be used on ways"
-msgstr ""
+msgstr "Peut être utilisé sur les chemins"
 
 #: crates/app/src/analysis_ui.rs
 msgid "Measure the area; all loaded data is checked for issues first"
@@ -6247,11 +6247,11 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "No page for this value; about the key {key}:"
-msgstr ""
+msgstr "Aucune page pour cette valeur. À propos de la clé {key} :"
 
 #: crates/app/src/wiki_ui.rs
 msgid "No page in your language yet, so it opens in English."
-msgstr ""
+msgstr "Aucune page dans votre langue pour l'instant, ouverture en anglais."
 
 #: crates/app/src/lanes_ui.rs
 msgid "No parking"
@@ -6453,7 +6453,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Nodes"
-msgstr ""
+msgstr "Nœuds"
 
 #: crates/app/src/crossings_ui.rs crates/app/src/lanes_ui.rs crates/app/src/profile_ui.rs crates/app/src/scripts_ui.rs crates/app/src/settings_ui.rs crates/app/src/shapes_ui.rs
 msgid "None"
@@ -6581,7 +6581,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Not to be used any more (there is a better way to map it)"
-msgstr ""
+msgstr "Ne plus utiliser (il existe une meilleure façon de le cartographier)"
 
 #: crates/app/src/download_object_ui.rs
 msgid "Not understood (an id needs n, w or r before it): {text}"
@@ -7100,7 +7100,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Open in the wiki"
-msgstr ""
+msgstr "Ouvrir dans le wiki"
 
 #: crates/app/src/traces_ui.rs
 msgid "Open it as a reference layer"
@@ -7313,7 +7313,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Out of use (what it describes no longer applies)"
-msgstr ""
+msgstr "Déprécié (ce qu'il décrit ne s'applique plus)"
 
 #: crates/mod-sidewalks/src/checks.rs
 msgid "Outdated crossing=zebra"
@@ -7885,10 +7885,9 @@ msgstr ""
 msgid "Problems in what you created or changed, and in the relations that contain it. Analysis checks all the loaded data."
 msgstr "Il y a des problèmes dans ce que vous avez créé ou modifié, ainsi que dans les relations qui le contiennent. L'analyse vérifie l'ensemble des données chargées."
 
-
 #: crates/app/src/wiki_ui.rs
 msgid "Proposed, not voted on yet"
-msgstr ""
+msgstr "Proposé, pas encore soumis au vote"
 
 #: crates/app/src/props.rs
 msgid "Province"
@@ -9741,19 +9740,19 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Should not be used on areas"
-msgstr ""
+msgstr "Ne doit pas être utilisé sur les surfaces"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Should not be used on nodes"
-msgstr ""
+msgstr "Ne doit pas être utilisé sur les nœuds"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Should not be used on relations"
-msgstr ""
+msgstr "Ne doit pas être utilisé sur les relations"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Should not be used on ways"
-msgstr ""
+msgstr "Ne doit pas être utilisé sur les chemins"
 
 #: crates/app/src/lanes_ui.rs
 msgid "Shoulder on the left"
@@ -10353,7 +10352,7 @@ msgstr "État"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Status:"
-msgstr ""
+msgstr "Statut :"
 
 #: crates/app/src/building_ui.rs
 msgid "Steel"
@@ -10787,7 +10786,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "The accepted way to map it, in wide use without a vote"
-msgstr ""
+msgstr "La façon reconnue de le cartographier, largement utilisée sans vote"
 
 #: crates/app/src/scripts_ui.rs
 msgid "The actions you ran in this session. Opening and saving files and downloads are left out, so the macro works on whatever is open where it runs; tick them to keep them."
@@ -11287,7 +11286,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "The wiki has no description for it."
-msgstr ""
+msgstr "Le wiki n'en contient aucune description."
 
 #: crates/app/src/props.rs
 msgid "The wiki marks the key {key} as {status}"
@@ -12204,15 +12203,15 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Used by many mappers, without a vote"
-msgstr ""
+msgstr "Utilisé par de nombreux contributeurs, sans vote"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Used on OSM (taginfo):"
-msgstr ""
+msgstr "Utilisé sur OSM (taginfo) :"
 
 #: crates/app/src/wiki_ui.rs
 msgid "Used on these elements:"
-msgstr ""
+msgstr "Utilisé sur ces éléments :"
 
 #: crates/app/src/menus.rs
 msgid "User Guide"
@@ -12553,7 +12552,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "Wiki"
-msgstr ""
+msgstr "Wiki"
 
 #: crates/app/src/settings_ui.rs
 msgid "Wiki saved for offline use (as of {date})"
@@ -12979,7 +12978,7 @@ msgstr "un chemin serait scindé deux fois. Comblez les discontinuités une par 
 
 #: crates/app/src/wiki_ui.rs
 msgid "abandoned"
-msgstr ""
+msgstr "abandonné"
 
 #: crates/mod-buildings/src/checks.rs
 msgid "about {pct}% of it has no part. With parts the outline isn't drawn in 3D, so that piece is missing"
@@ -13045,7 +13044,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "approved"
-msgstr ""
+msgstr "approuvé"
 
 #: crates/app/src/analysis_ui.rs
 msgid "area"
@@ -13241,7 +13240,7 @@ msgstr "jour"
 
 #: crates/app/src/wiki_ui.rs
 msgid "de facto"
-msgstr ""
+msgstr "de facto"
 
 #: crates/app/src/main.rs
 msgid "default"
@@ -13269,7 +13268,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "deprecated"
-msgstr ""
+msgstr "déconseillé"
 
 #: crates/mod-lanes/src/tools.rs
 msgid "direction must be forward, backward or both_ways, not {d}"
@@ -14016,7 +14015,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "obsolete"
-msgstr ""
+msgstr "obsolète"
 
 #: crates/packs/src/checks.rs
 msgid "one excludes the other"
@@ -14106,7 +14105,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "proposed"
-msgstr ""
+msgstr "proposé"
 
 #: crates/app/src/map.rs
 msgid "railways"
@@ -14118,7 +14117,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "rejected"
-msgstr ""
+msgstr "rejeté"
 
 #: crates/app/src/props.rs
 msgid "relation"
@@ -14788,7 +14787,7 @@ msgstr ""
 
 #: crates/app/src/wiki_ui.rs
 msgid "voting"
-msgstr ""
+msgstr "en cours de vote"
 
 #: crates/app/src/profile_ui.rs
 msgid "ways"
