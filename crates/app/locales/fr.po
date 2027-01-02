@@ -3473,7 +3473,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "Far from its Wikidata item"
-msgstr ""
+msgstr "Éloigné de son élément Wikidata"
 
 #: crates/app/src/settings_ui.rs
 msgid "Farther"
@@ -5839,19 +5839,19 @@ msgstr "Déplacer la sélection d'une distance en mètres"
 
 #: crates/validator/src/wikidata.rs
 msgid "Move to brand:wikidata"
-msgstr ""
+msgstr "Déplacer vers brand:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "Move to name:etymology:wikidata"
-msgstr ""
+msgstr "Déplacer vers name:etymology:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "Move to species:wikidata"
-msgstr ""
+msgstr "Déplacer vers species:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "Move to subject:wikidata"
-msgstr ""
+msgstr "Déplacer vers subject:wikidata"
 
 #: crates/mod-buildings/src/checks.rs
 msgid "Move to the right key"
@@ -8338,7 +8338,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "Remove wikidata"
-msgstr ""
+msgstr "Supprimer wikidata"
 
 #: crates/mod-brands/src/tools.rs
 msgid "Remove {0}"
@@ -10657,7 +10657,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "Tags unlike its Wikidata item's"
-msgstr ""
+msgstr "Attributs différents de ceux de son élément Wikidata"
 
 #: crates/app/src/start_ui.rs
 msgid "Take it out of the list"
@@ -12163,7 +12163,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "Use the item it was merged into"
-msgstr ""
+msgstr "Utiliser l'élément dans lequel il a été fusionné"
 
 #: crates/app/src/settings_ui.rs
 msgid "Use the layers shown now"
@@ -12568,31 +12568,31 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item is a Wikimedia page"
-msgstr ""
+msgstr "L'élément Wikidata est une page Wikimédia"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item is a brand or chain"
-msgstr ""
+msgstr "L'élément Wikidata est une marque ou une enseigne"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item is a name"
-msgstr ""
+msgstr "L'élément Wikidata est un nom"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item is a person"
-msgstr ""
+msgstr "L'élément Wikidata est une personne"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item is a species"
-msgstr ""
+msgstr "L'élément Wikidata est une espèce"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item merged into another"
-msgstr ""
+msgstr "Élément Wikidata fusionné dans un autre"
 
 #: crates/validator/src/wikidata.rs
 msgid "Wikidata item that doesn't exist"
-msgstr ""
+msgstr "Élément Wikidata inexistant"
 
 #: crates/validator/src/lib.rs
 msgid "Wikidata item that isn't the place"
@@ -15037,35 +15037,35 @@ msgstr[1] "{id} installé, avec {n} règles"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a brand or company, so its places take it in brand:wikidata"
-msgstr ""
+msgstr "{id} est une marque ou une entreprise, ses établissements le renseignent donc dans brand:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a disambiguation page, list or category, not this place"
-msgstr ""
+msgstr "{id} est une page d'homonymie, une liste ou une catégorie, pas ce lieu"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a given or family name, not this place"
-msgstr ""
+msgstr "{id} est un prénom ou un nom de famille, pas ce lieu"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a kind of thing OSM tags {list}"
-msgstr ""
+msgstr "{id} est un type d'objet avec les attribus OSM {list}"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a person, so who it honours goes in subject:wikidata"
-msgstr ""
+msgstr "{id} est une personne, la personne commémorée se renseigne donc dans subject:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a person, so who the name honours goes in name:etymology:wikidata"
-msgstr ""
+msgstr "{id} est une personne, la personne commémorée se renseigne donc dans name:etymology:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is a species or other taxon, so it goes in species:wikidata"
-msgstr ""
+msgstr "{id} est une espèce ou un autre taxon, il se renseigne donc dans species:wikidata"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is now {to}"
-msgstr ""
+msgstr "{id} est désormais {to}"
 
 #: crates/app/src/settings_ui.rs
 msgid "{id} is under {licence}, which isn't open. Mapache can download it for your own use; it isn't shared."
@@ -15073,7 +15073,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} is {km} km away"
-msgstr ""
+msgstr "{id} est à {km} km"
 
 #: crates/app/src/main.rs
 msgid "{id} reloaded, with {n} class"
@@ -15099,7 +15099,7 @@ msgstr "{id} restauré"
 
 #: crates/validator/src/wikidata.rs
 msgid "{id} was deleted, or never existed"
-msgstr ""
+msgstr "{id} a été supprimé ou n'a jamais existé"
 
 #: crates/app/src/review.rs
 msgid "{id} · moved"
@@ -16482,7 +16482,7 @@ msgstr ""
 
 #: crates/validator/src/wikidata.rs
 msgid "{w} or {rest}"
-msgstr ""
+msgstr "{w} ou {rest}"
 
 #: crates/app/src/main.rs
 msgid "“{step}” changes more than {limit} objects at once. It has been reverted pending your confirmation; if allowed, it will be reapplied and can still be undone."
