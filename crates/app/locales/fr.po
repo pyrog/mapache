@@ -168,7 +168,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "A day is a number from 1 to 31, on both ends or neither"
-msgstr ""
+msgstr "Un jour est un nombre de 1 à 31, aux deux extrémités ou à aucune"
 
 #: crates/app/src/settings_ui.rs
 msgid "A drag that moves a point or the selection farther than this asks before moving it: usually a point grabbed when the map was meant to move."
@@ -696,7 +696,7 @@ msgstr "Ajouter les attributs {tags} à {objects}"
 
 #: crates/app/src/hours_ui.rs
 msgid "Add these hours"
-msgstr ""
+msgstr "Ajouter ces horaires"
 
 #: crates/app/src/props.rs
 msgid "Add this key, then type its value"
@@ -860,7 +860,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "All day"
-msgstr ""
+msgstr "Toute la journée"
 
 #: crates/app/src/analysis_ui.rs
 msgid "All fit"
@@ -896,7 +896,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "All year"
-msgstr ""
+msgstr "Toute l'année"
 
 #: crates/app/src/main.rs
 msgid "Allow"
@@ -1124,7 +1124,7 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Apr"
-msgstr ""
+msgstr "avr."
 
 #: crates/app/src/props.rs
 msgid "Area {area} · perimeter {len}"
@@ -1148,7 +1148,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "As on other days"
-msgstr ""
+msgstr "Comme les autres jours"
 
 #: crates/app/src/history_list.rs
 msgid "As opened"
@@ -1238,7 +1238,7 @@ msgstr "À {lat}, {lon} (le repère bleu)"
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Aug"
-msgstr ""
+msgstr "août"
 
 #: crates/app/src/main.rs
 msgid "Auto"
@@ -1722,7 +1722,7 @@ msgstr ""
 
 #: crates/app/src/building_ui.rs crates/app/src/hours_ui.rs
 msgid "Changes go to all {n} selected"
-msgstr ""
+msgstr "Les modifications s'appliquent aux {n} éléments sélectionnés"
 
 #: crates/app/src/outliner.rs
 msgid "Changes to upload"
@@ -2065,7 +2065,7 @@ msgstr "Fermer « {name} » ?" ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Closed"
-msgstr ""
+msgstr "Fermé"
 
 #: crates/app/src/changesets_ui.rs
 msgid "Closed changeset {id}"
@@ -2073,7 +2073,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Closed these days (off)"
-msgstr ""
+msgstr "Fermé ces jours-là (off)"
 
 #: crates/app/src/settings_ui.rs
 msgid "Closer"
@@ -2559,13 +2559,13 @@ msgstr "Données, imagerie et liens de cette carte uniquement. Ce qui concerne l
 
 #: crates/app/src/hours_ui.rs
 msgid "Days left out are as the rest of the year."
-msgstr ""
+msgstr "Les jours exclus suivent les horaires du reste de l'année."
 
 #. TRANSLATORS: a month's short name (a season's tab: "Jun–Sep").
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Dec"
-msgstr ""
+msgstr "déc."
 
 #: crates/validator/src/lib.rs
 msgid "Decimal comma in a measurement"
@@ -3062,7 +3062,7 @@ msgstr "Tracez un rectangle pour le télécharger · Échap annule"
 
 #: crates/app/src/hours_ui.rs
 msgid "Drag across the bar to add hours, or a span's end to move it"
-msgstr ""
+msgstr "Faites glisser sur la barre pour ajouter des horaires, ou sur l'extrémité d'une plage pour la déplacer"
 
 #: crates/app/src/shapes_ui.rs
 msgid "Drag it up or down to put the panel elsewhere; the order is kept"
@@ -3343,7 +3343,7 @@ msgstr "Échap"
 
 #: crates/app/src/hours_ui.rs
 msgid "Every day"
-msgstr ""
+msgstr "Tous les jours"
 
 #: crates/app/src/main.rs
 msgid "Every layer closes (data, reference, photos and notes) and the map starts empty. Nothing unsaved is lost."
@@ -3491,7 +3491,7 @@ msgstr "Favoris"
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Feb"
-msgstr ""
+msgstr "févr."
 
 #: crates/app/src/lanes_ui.rs
 msgid "Fee"
@@ -3824,7 +3824,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Fri"
-msgstr ""
+msgstr "Ven"
 
 #: crates/app/src/download_object_ui.rs
 msgid "From"
@@ -4205,11 +4205,11 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Holidays"
-msgstr ""
+msgstr "Jours fériés"
 
 #: crates/app/src/hours_ui.rs
 msgid "Hours of their own during school holidays (SH)"
-msgstr ""
+msgstr "Horaires spécifiques pendant les vacances scolaires (SH)"
 
 #: crates/app/src/props.rs
 msgid "House name"
@@ -4754,7 +4754,7 @@ msgstr[1] "Les règles JOSM forment désormais un pack de {n} règles, et {mapcs
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Jan"
-msgstr ""
+msgstr "janv."
 
 #: crates/app/src/map.rs
 msgid "Join"
@@ -4804,13 +4804,13 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Jul"
-msgstr ""
+msgstr "juil."
 
 #. TRANSLATORS: a month's short name (a season's tab: "Jun–Sep").
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Jun"
-msgstr ""
+msgstr "juin"
 
 #: crates/app/src/main.rs
 msgid "Keep Mapache open"
@@ -5006,7 +5006,7 @@ msgstr "Calques"
 
 #: crates/app/src/hours_ui.rs
 msgid "Leave out"
-msgstr ""
+msgstr "Exclure"
 
 #: crates/app/src/review.rs
 msgid "Leave the changeset open after uploading"
@@ -5031,7 +5031,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Left out of the hours, so a weekday is closed and a holiday opens as on other days"
-msgstr ""
+msgstr "Exclu des horaires : un jour de semaine est donc fermé et un jour férié suit les horaires habituels"
 
 #: crates/app/src/profile_ui.rs
 msgid "Left side"
@@ -5269,7 +5269,7 @@ msgstr[1] "Macro {name} : {n} actions, une étape d'annulation"
 
 #: crates/app/src/hours_ui.rs
 msgid "Main"
-msgstr ""
+msgstr "Principal"
 
 #: crates/mod-buildings/src/parts.rs
 msgid "Make a building part"
@@ -5444,7 +5444,7 @@ msgstr "Les cartes générées depuis OSM, comme OpenStreetMap Carto, affichent 
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Mar"
-msgstr ""
+msgstr "mars"
 
 #: crates/app/src/building_ui.rs
 msgid "Marble"
@@ -5494,7 +5494,7 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "May"
-msgstr ""
+msgstr "mai"
 
 #: crates/app/src/wiki_ui.rs
 msgid "May be used on areas"
@@ -5723,7 +5723,7 @@ msgstr "Les modules ajoutent des outils pour les bâtiments, voies, trottoirs, i
 
 #: crates/app/src/hours_ui.rs
 msgid "Mon"
-msgstr ""
+msgstr "Lun"
 
 #: crates/mod-transit/src/tools.rs
 msgid "Monorail"
@@ -5731,15 +5731,15 @@ msgstr "Monorail"
 
 #: crates/app/src/hours_ui.rs
 msgid "Months with hours of their own"
-msgstr ""
+msgstr "Mois ayant des horaires spécifiques"
 
 #: crates/app/src/hours_ui.rs
 msgid "Months with hours of their own; with days, dates (Dec 24–26)"
-msgstr ""
+msgstr "Mois ayant des horaires spécifiques. Avec des jours, des dates (24–26 déc.)"
 
 #: crates/app/src/hours_ui.rs
 msgid "Mon–Fri"
-msgstr ""
+msgstr "Lun–Ven"
 
 #: crates/mod-lanes/src/checks.rs
 msgid "More lanes than any road has"
@@ -6601,7 +6601,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Note"
-msgstr ""
+msgstr "Note"
 
 #: crates/app/src/notes_ui.rs crates/app/src/outliner.rs
 msgid "Note {id}"
@@ -6691,7 +6691,7 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Nov"
-msgstr ""
+msgstr "nov."
 
 #: crates/app/src/props.rs
 msgid "Number"
@@ -6761,7 +6761,7 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Oct"
-msgstr ""
+msgstr "oct."
 
 #: crates/app/src/lanes_ui.rs
 msgid "Odd lane count without directional split"
@@ -7088,7 +7088,7 @@ msgstr "Ouvrir un fichier…"
 
 #: crates/app/src/hours_ui.rs
 msgid "Open from 00:00 to 24:00"
-msgstr ""
+msgstr "Ouvert de 00:00 à 24:00"
 
 #: crates/app/src/outliner.rs
 msgid "Open from an address…"
@@ -7631,7 +7631,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Pick a day to type its hours"
-msgstr ""
+msgstr "Choisissez un jour pour saisir ses horaires"
 
 #: crates/app/src/brands_ui.rs
 msgid "Pick a flag"
@@ -8295,7 +8295,7 @@ msgstr "Les retirer de l'itinéraire maître"
 
 #: crates/app/src/hours_ui.rs
 msgid "Remove these hours"
-msgstr ""
+msgstr "Supprimer ces horaires"
 
 #: crates/app/src/continuity.rs
 msgid "Remove this member from the relation"
@@ -8313,7 +8313,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Remove this season"
-msgstr ""
+msgstr "Supprimer cette saison"
 
 #: crates/app/src/shapes_ui.rs
 msgid "Remove this shape"
@@ -8465,7 +8465,7 @@ msgstr "Résolues"
 
 #: crates/app/src/hours_ui.rs
 msgid "Rest of the year"
-msgstr ""
+msgstr "Reste de l'année"
 
 #: crates/app/src/settings_ui.rs crates/app/src/ui/chrome.rs
 msgid "Restore"
@@ -8866,7 +8866,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Sat"
-msgstr ""
+msgstr "Sam"
 
 #: crates/app/src/imagery.rs crates/app/src/imagery_sets.rs crates/app/src/leave_ui.rs crates/app/src/main.rs crates/app/src/menus.rs crates/app/src/query_ui.rs crates/app/src/settings_ui.rs
 msgid "Save"
@@ -8974,7 +8974,7 @@ msgstr[1] "Mettre à l'échelle {n} nœuds"
 
 #: crates/app/src/hours_ui.rs
 msgid "School holidays"
-msgstr ""
+msgstr "Vacances scolaires"
 
 #: crates/app/src/imagery.rs crates/app/src/props.rs
 msgid "Search"
@@ -9054,7 +9054,7 @@ msgstr "Recherche en cours…"
 
 #: crates/app/src/hours_ui.rs
 msgid "Season"
-msgstr ""
+msgstr "Saison"
 
 #: crates/app/src/settings_ui.rs
 msgid "Secondary road"
@@ -9456,7 +9456,7 @@ msgstr ""
 #: crates/app/src/hours_ui.rs
 msgctxt "month"
 msgid "Sep"
-msgstr ""
+msgstr "sept."
 
 #: crates/mod-phone/src/checks.rs
 msgid "Separate with ;"
@@ -9589,7 +9589,7 @@ msgstr[1] ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Set the same hours for all"
-msgstr ""
+msgstr "Appliquer les mêmes horaires à tous"
 
 #: crates/mod-brands/src/tools.rs
 msgid "Set the tags of a brand, operator or network of the Name Suggestion Index on the selected places (params: id: the entry's id; only_missing: true adds only the keys a place lacks; remove: true takes off the tags of the entry's kind instead, as brand and brand:*; not: true says instead that the places are not that one, in not:brand:wikidata, so it isn't offered again)"
@@ -10324,7 +10324,7 @@ msgstr "Démarrer une nouvelle session ?"
 
 #: crates/app/src/hours_ui.rs
 msgid "Start a new week"
-msgstr ""
+msgstr "Commencer une nouvelle semaine"
 
 #: crates/app/src/main.rs
 msgid "Start over"
@@ -10558,7 +10558,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Sun"
-msgstr ""
+msgstr "Dim"
 
 #: crates/app/src/props.rs
 msgid "Superroute"
@@ -11135,7 +11135,7 @@ msgstr "Les objets sélectionnés n'ont aucun attribut en commun"
 
 #: crates/app/src/hours_ui.rs
 msgid "The selected places have different hours."
-msgstr ""
+msgstr "Les lieux sélectionnés ont des horaires différents."
 
 #: crates/tools/src/relations.rs
 msgid "The selected ways don't form closed rings"
@@ -11367,15 +11367,15 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "These aren't opening hours as the OSM wiki writes them. Fix them as text in the tags, or start a new week to replace them."
-msgstr ""
+msgstr "Ces horaires ne respectent pas le format du wiki OSM. Corrigez-les en texte dans les attributs, ou commencez une nouvelle semaine pour les remplacer."
 
 #: crates/app/src/hours_ui.rs
 msgid "These days have different hours, so a change sets them all alike"
-msgstr ""
+msgstr "Ces jours ont des horaires différents, toute modification les rendra donc identiques"
 
 #: crates/app/src/hours_ui.rs
 msgid "These hours say more than weeks can show (school holidays, sunrise, comments…). Edit them as text in the tags, or start a new week to replace them."
-msgstr ""
+msgstr "Ces horaires contiennent plus d'informations qu'une semaine type ne peut en afficher (vacances scolaires, lever du soleil, commentaires…). Modifiez-les en texte dans les attributs, ou commencez une nouvelle semaine pour les remplacer."
 
 #: crates/app/src/translate_ui.rs
 msgid "They are copied and a page of GitHub opens in your browser. Paste them there and send it. You need a GitHub account, and what you send is public."
@@ -11516,7 +11516,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Thu"
-msgstr ""
+msgstr "Jeu"
 
 #: crates/app/src/imagery.rs
 msgid "Thunderforest API key"
@@ -11729,7 +11729,7 @@ msgstr "Essayez d'autres mots ou ajoutez la ville"
 
 #: crates/app/src/hours_ui.rs
 msgid "Tue"
-msgstr ""
+msgstr "Mar"
 
 #: crates/app/src/shapes_ui.rs
 msgid "Turn"
@@ -12392,11 +12392,11 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "Wed"
-msgstr ""
+msgstr "Mer"
 
 #: crates/app/src/hours_ui.rs
 msgid "Weekend"
-msgstr ""
+msgstr "Week-end"
 
 #: crates/app/src/start_ui.rs
 msgid "Welcome to Mapache"
@@ -13061,11 +13061,11 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "as on other days"
-msgstr ""
+msgstr "comme les autres jours"
 
 #: crates/app/src/hours_ui.rs
 msgid "as the rest of the year"
-msgstr ""
+msgstr "comme le reste de l'année"
 
 #: crates/mod-buildings/src/model.rs
 msgid "asphalt"
@@ -13121,7 +13121,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "by appointment, except holidays…"
-msgstr ""
+msgstr "sur rendez-vous, sauf jours fériés…"
 
 #: crates/app/src/history_list.rs
 msgid "by {agent}"
@@ -13165,7 +13165,7 @@ msgstr ""
 
 #: crates/app/src/changesets_ui.rs crates/app/src/hours_ui.rs
 msgid "closed"
-msgstr ""
+msgstr "fermé"
 
 #: crates/app/src/changesets_ui.rs
 msgid "closed at"
@@ -13233,11 +13233,11 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "dawn"
-msgstr ""
+msgstr "aube"
 
 #: crates/app/src/hours_ui.rs
 msgid "day"
-msgstr ""
+msgstr "jour"
 
 #: crates/app/src/wiki_ui.rs
 msgid "de facto"
@@ -13301,7 +13301,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "dusk"
-msgstr ""
+msgstr "crépuscule"
 
 #: crates/app/src/lanes_ui.rs
 msgid "e.g. 2 hours"
@@ -13325,7 +13325,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "end not said"
-msgstr ""
+msgstr "fin non précisée"
 
 #: crates/core/src/route_roles.rs
 msgid "entrance"
@@ -13382,7 +13382,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "from"
-msgstr ""
+msgstr "de"
 
 #: crates/mod-lanes/src/tools.rs
 msgid "from 0 to {MAX} lanes each way"
@@ -13772,7 +13772,7 @@ msgstr "nouveau"
 
 #: crates/app/src/hours_ui.rs
 msgid "next day"
-msgstr ""
+msgstr "lendemain"
 
 #: crates/mod-lanes/src/connectivity.rs
 msgid "no \":\" in {part}"
@@ -13964,7 +13964,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "not in the hours (closed)"
-msgstr ""
+msgstr "hors des horaires (fermé)"
 
 #: crates/io/src/history.rs
 msgid "not on the server (new, or from another server)"
@@ -14312,11 +14312,11 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "sunrise"
-msgstr ""
+msgstr "lever du soleil"
 
 #: crates/app/src/hours_ui.rs
 msgid "sunset"
-msgstr ""
+msgstr "coucher du soleil"
 
 #: crates/mod-sidewalks/src/checks.rs
 msgid "surface=* tells how accessible it is"
@@ -14800,7 +14800,7 @@ msgstr ""
 
 #: crates/app/src/hours_ui.rs
 msgid "week"
-msgstr ""
+msgstr "semaine"
 
 #: crates/app/src/palette.rs
 msgid "what the OSM wiki says"
