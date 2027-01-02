@@ -548,7 +548,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Add a shared node wherever the selected ways cross (with one way, wherever it crosses any other)"
-msgstr ""
+msgstr "Ajouter un nœud partagé partout où les chemins sélectionnés se croisent (avec un seul chemin, partout où il en croise un autre)"
 
 #: crates/app/src/settings_ui.rs
 msgid "Add a style file…"
@@ -1216,7 +1216,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "At most"
-msgstr ""
+msgstr "Au plus"
 
 #: crates/mod-sidewalks/src/shift.rs
 msgid "At most 50 m at a time"
@@ -1414,7 +1414,7 @@ msgstr "Numéro d'îlot"
 
 #: crates/tools/src/topology/areas.rs
 msgid "Both nodes must be on the area's outline"
-msgstr ""
+msgstr "Les deux nœuds doivent se trouver sur le contour de la surface"
 
 #: crates/mod-lanes/src/connectivity.rs
 msgid "Both roads must end at the junction (split them there)"
@@ -2101,11 +2101,11 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Combine ways"
-msgstr ""
+msgstr "Combiner les chemins"              
 
 #: crates/tools/src/topology/ways.rs
 msgid "Combine {0} ways"
-msgstr ""
+msgstr "Combiner {0} chemins"
 
 #: crates/app/src/query_help.rs
 msgid "Combining terms"
@@ -2205,7 +2205,7 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Conflicting tags: {0}"
-msgstr ""
+msgstr "Attributs en conflit : {0}"
 
 #: crates/validator/src/lib.rs
 msgid "Connect"
@@ -2221,7 +2221,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Connect loose ends"
-msgstr ""
+msgstr "Raccorder les extrémités libres"
 
 #: crates/editor/src/lib.rs
 msgid "Connect node"
@@ -2245,7 +2245,7 @@ msgstr "Numéro de conscription"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Continue loose ends of the selected ways (or selected end nodes) in their direction until they meet a way, and join it there"
-msgstr ""
+msgstr "Prolonger les extrémités libres des chemins sélectionnés (ou les nœuds d'extrémité sélectionnés) dans leur direction jusqu'à rencontrer un chemin, et les y raccorder"
 
 #: crates/mod-turns/src/checks.rs crates/mod-turns/src/lib.rs
 msgid "Contradicting turn restrictions"
@@ -2513,7 +2513,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Cut loose ends of the selected ways back to the last way they cross, and join it there"
-msgstr ""
+msgstr "Couper les extrémités libres des chemins sélectionnés jusqu'au dernier chemin croisé, et les y raccorder"
 
 #: crates/app/src/palette.rs
 msgid "Cycle imagery layers (the top one goes under the others)"
@@ -3215,7 +3215,7 @@ msgstr ""
 
 #: crates/tools/src/geometry/align.rs crates/tools/src/topology/ways.rs
 msgid "Each way needs two nodes or more"
-msgstr ""
+msgstr "Chaque chemin doit comporter au moins deux nœuds"
 
 #: crates/app/src/download_object_ui.rs
 msgid "Each with its type (n123, w45, r6, node/123, way 45, or an openstreetmap.org address), separated by commas, spaces or lines."
@@ -3449,7 +3449,7 @@ msgstr "Prolonger l'itinéraire"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Extend to next way"
-msgstr ""
+msgstr "Prolonger jusqu'au chemin suivant"
 
 #: crates/editor/src/actions.rs
 msgid "Extend way"
@@ -3461,7 +3461,7 @@ msgstr ""
 
 #: crates/tools/src/edit/copy.rs
 msgid "Extract point"
-msgstr ""
+msgstr "Extraire le point"
 
 #: crates/tools/src/geometry/shape.rs
 msgid "Extrude"
@@ -3820,7 +3820,7 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Free the selected nodes from their ways, or only from the ways selected with them (each way gets its own node)"
-msgstr ""
+msgstr "Détacher les nœuds sélectionnés de leurs chemins, ou uniquement des chemins sélectionnés avec eux (chaque chemin obtient son propre nœud)"
 
 #: crates/app/src/hours_ui.rs
 msgid "Fri"
@@ -4762,15 +4762,15 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "Join areas"
-msgstr ""
+msgstr "Fusionner les surfaces" 
 
 #: crates/tools/src/topology/areas.rs
 msgid "Join areas that overlap or touch into one outline, with nodes where their edges cross (holes left between them make a multipolygon); a multipolygon's outer rings join within it"
-msgstr ""
+msgstr "Fusionner les surfaces qui se chevauchent ou se touchent en un seul contour, avec des nœuds aux intersections de leurs bords (les trous laissés entre elles forment un multipolygone). Les anneaux externes d'un multipolygone sont fusionnés en son sein"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Join at crossings"
-msgstr ""
+msgstr "Raccorder aux intersections"
 
 #: crates/mod-sidewalks/src/checks.rs
 msgid "Join it"
@@ -4778,23 +4778,23 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Join loose ends to the nearest node or way within the distance, moving each end onto it as a junction"
-msgstr ""
+msgstr "Raccorder les extrémités libres au nœud ou au chemin le plus proche dans cette distance, en déplaçant chaque extrémité dessus pour former une jonction"
 
 #: crates/tools/src/topology/areas.rs
 msgid "Join the outer rings of one multipolygon, or areas outside any"
-msgstr ""
+msgstr "Fusionner les anneaux externes d'un même multipolygone, ou des surfaces extérieures à tout multipolygone"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Join ways that share end nodes into one"
-msgstr ""
+msgstr "Combiner tous les chemins partageant un nœud d'extrémité"
 
 #: crates/tools/src/topology/areas.rs
 msgid "Join {0} areas"
-msgstr ""
+msgstr "Fusionner {0} surfaces"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Join {0} crossings"
-msgstr ""
+msgstr "Fusionner {0} croisements"
 
 #: crates/app/src/continuity.rs
 msgid "Joins the route at one end only. The other end is {m} m from it"
@@ -5591,7 +5591,7 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Merge nodes"
-msgstr ""
+msgstr "Fusionner les nœuds"
 
 #: crates/mod-buildings/src/lib.rs crates/mod-buildings/src/parts.rs
 msgid "Merge parts"
@@ -5612,11 +5612,11 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Merge the nodes into one, at the position of the last selected"
-msgstr ""
+msgstr "Fusionner tous les nœuds, à la position du dernier sélectionné"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Merge {0} nodes"
-msgstr ""
+msgstr "Fusionner {0} nœuds"
 
 #: crates/editor/src/actions.rs
 msgid "Merged {name}: {0} added, {1} updated{kept}"
@@ -6123,11 +6123,11 @@ msgstr "Aucun conflit, le serveur ne contient rien de plus récent que vos modif
 
 #: crates/tools/src/topology/cad.rs
 msgid "No crossing within {max} m of a loose end"
-msgstr ""
+msgstr "Aucune intersection à moins de {max} m d'une extrémité libre"
 
 #: crates/tools/src/topology/cad.rs
 msgid "No crossings without a shared node"
-msgstr ""
+msgstr "Aucune intersection sans nœud partagé"
 
 #: crates/app/src/crossings_ui.rs
 msgid "No curb"
@@ -6429,7 +6429,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "No way ahead within {max} m"
-msgstr ""
+msgstr "Aucun chemin devant à moins de {max} m"
 
 #: crates/mod-transit/src/lib.rs
 msgid "No ways yet"
@@ -6657,7 +6657,7 @@ msgstr "Rien à vérifier, aucun objet existant n'ayant été modifié"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Nothing to connect within {max} m"
-msgstr ""
+msgstr "Rien à raccorder à moins de {max} m"
 
 #: crates/editor/src/actions.rs
 msgid "Nothing to convert (no lines, areas or points)"
@@ -6874,7 +6874,7 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "Only a multipolygon's outer rings join (its inner ones are holes)"
-msgstr ""
+msgstr "Seuls les anneaux externes d'un multipolygone sont fusionnés (les anneaux internes sont des trous)"
 
 #: crates/app/src/crossings_ui.rs
 msgid "Only a node on the road"
@@ -7377,7 +7377,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Overshoot at most"
-msgstr ""
+msgstr "Dépassement maximal"
 
 #: crates/app/src/analysis_ui.rs
 msgid "Overview"
@@ -9161,7 +9161,7 @@ msgstr "Sélectionnez un chemin ou plusieurs points"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Select a way with a loose end (or its end node)"
-msgstr ""
+msgstr "Sélectionnez un chemin avec une extrémité libre (ou son nœud d'extrémité)"
 
 #: crates/app/src/analysis_ui.rs crates/app/src/props.rs
 msgid "Select all"
@@ -9185,11 +9185,11 @@ msgstr "Sélectionnez au moins un chemin"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Select at least two nodes"
-msgstr ""
+msgstr "Sélectionnez au moins deux nœuds"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Select at least two ways"
-msgstr ""
+msgstr "Sélectionnez au moins deux chemins"
 
 #: crates/mod-buildings/src/draw.rs
 msgid "Select buildings drawn as ways"
@@ -9225,7 +9225,7 @@ msgstr "Sélectionnez des nœuds ou des chemins"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Select nodes shared by several ways, or nodes of a way that have tags or are in a relation"
-msgstr ""
+msgstr "Sélectionnez des nœuds partagés par plusieurs chemins, ou des nœuds d'un chemin portant des attributs ou inclus dans une relation"
 
 #: crates/mod-transit/src/tools.rs
 msgid "Select nothing, or the stop the route starts at"
@@ -9237,7 +9237,7 @@ msgstr "Sélectionnez une surface"
 
 #: crates/tools/src/topology/areas.rs
 msgid "Select one area and two of its nodes, or a way across it"
-msgstr ""
+msgstr "Sélectionnez une surface et deux de ses nœuds, ou un chemin la traversant"
 
 #: crates/mod-buildings/src/parts.rs
 msgid "Select one building and its parts"
@@ -9265,7 +9265,7 @@ msgstr "Sélectionnez un objet à fusionner dans un autre"
 
 #: crates/tools/src/topology/cad.rs
 msgid "Select one or more ways"
-msgstr ""
+msgstr "Sélectionnez un ou plusieurs chemins"
 
 #: crates/tools/src/relations.rs
 msgid "Select one relation"
@@ -9313,7 +9313,7 @@ msgstr "Sélectionner l'objet suivant sous le pointeur"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Select the node to split at"
-msgstr ""
+msgstr "Sélectionnez le nœud où couper"
 
 #: crates/app/src/analysis_ui.rs
 msgid "Select the objects at fault on {key}"
@@ -9375,7 +9375,7 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "Select two areas or more (closed ways)"
-msgstr ""
+msgstr "Sélectionnez au moins deux surfaces (chemins fermés)"
 
 #: crates/tools/src/geometry/shape.rs
 msgid "Select two nodes in a row of a way (a wall to pull out)"
@@ -10227,11 +10227,11 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "Split an area in two, along the line between two of its nodes or along a way drawn across it (dropped if it has no tags)"
-msgstr ""
+msgstr "Couper une surface en deux, le long de la ligne entre deux de ses nœuds ou le long d'un chemin tracé à travers elle (supprimé s'il n'a pas d'attributs)"
 
 #: crates/tools/src/topology/areas.rs
 msgid "Split area"
-msgstr ""
+msgstr "Couper la surface"
 
 #: crates/mod-sidewalks/src/lib.rs
 msgid "Split by facades"
@@ -10267,11 +10267,11 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "Split way"
-msgstr ""
+msgstr "Couper le chemin"
 
 #: crates/tools/src/topology/ways.rs
 msgid "Split ways at the selected nodes"
-msgstr ""
+msgstr "Couper les chemins aux nœuds sélectionnés"
 
 #: crates/app/src/continuity.rs
 msgid "Split {name} here"
@@ -10814,11 +10814,11 @@ msgstr "La surface n'a rien à extraire (uniquement des attributs de contour)"
 
 #: crates/tools/src/topology/areas.rs
 msgid "The area is part of a relation (a multipolygon…), so it isn't split"
-msgstr ""
+msgstr "La surface fait partie d'une relation (un multipolygone…), elle n'est donc pas scindée"
 
 #: crates/tools/src/topology/areas.rs
 msgid "The areas don't overlap or touch"
-msgstr ""
+msgstr "Les surfaces ne se chevauchent pas ou ne se touchent pas"
 
 #: crates/app/src/main.rs
 msgid "The brand index couldn't load: {e}"
@@ -10990,7 +10990,7 @@ msgstr ""
 
 #: crates/tools/src/topology/ways.rs
 msgid "The node is not in the middle of any way (closed ways need two)"
-msgstr ""
+msgstr "Le nœud ne se trouve au milieu d'aucun chemin (les chemins fermés en nécessitent deux)"
 
 #: crates/app/src/outliner.rs
 msgid "The notes of the area, to read, comment on and resolve"
@@ -11006,7 +11006,7 @@ msgstr "Les autres vérifications n'ont détecté aucun problème."
 
 #: crates/tools/src/topology/areas.rs
 msgid "The outline doesn't close; check the areas for overlapping edges"
-msgstr ""
+msgstr "Le contour ne se ferme pas. Vérifiez que les surfaces n'ont pas de bords qui se chevauchent"
 
 #: crates/mod-buildings/src/draw.rs
 msgid "The outline is too irregular to cut across, so draw the cuts with Split area"
@@ -11210,7 +11210,7 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "The two nodes are next to each other, so there's nothing to cut"
-msgstr ""
+msgstr "Les deux nœuds sont consécutifs, il n'y a donc rien à couper"
 
 #: crates/tools/src/geometry/shape.rs
 msgid "The two nodes are on the same spot"
@@ -11246,7 +11246,7 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "The way must start and end on the area's outline"
-msgstr ""
+msgstr "Le chemin doit commencer et se terminer sur le contour de la surface"
 
 #: crates/app/src/lanes_ui.rs
 msgid "The way runs along"
@@ -11258,7 +11258,7 @@ msgstr ""
 
 #: crates/tools/src/topology/areas.rs
 msgid "The way touches the outline in between. Split along a way that only meets it at its ends"
-msgstr ""
+msgstr "Le chemin touche le contour entre ses extrémités. Scindez selon un chemin qui ne rencontre le contour qu'à ses extrémités"
 
 #: crates/mod-transit/src/lib.rs
 msgid "The ways connect"
@@ -11266,7 +11266,7 @@ msgstr "Les chemins sont connectés"
 
 #: crates/tools/src/topology/ways.rs
 msgid "The ways do not form a continuous chain"
-msgstr ""
+msgstr "Les chemins ne forment pas une chaîne continue"
 
 #: crates/tools/src/geometry/align.rs
 msgid "The ways share more than one node, so the second can't turn"
@@ -11696,7 +11696,7 @@ msgstr ""
 
 #: crates/tools/src/topology/cad.rs
 msgid "Trim overshoot"
-msgstr ""
+msgstr "Couper le surplus"
 
 #: crates/mod-transit/src/tools.rs
 msgid "Trolleybus"
